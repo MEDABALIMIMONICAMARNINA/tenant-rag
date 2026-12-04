@@ -29,6 +29,8 @@ flowchart LR
 | Forbidden or cross-tenant chunks returned | 0 |
 | Filter overhead, mean (5,012 chunks, 21 tenants) | -0.40 ms (6.54 to 6.14 ms) |
 | Filter overhead, p95 | -0.39 ms (7.16 to 6.77 ms) |
+| Permission revoke effective in | 82 ms |
+| Permission revoke effective in | 82 ms |
 
 ## Quick start
 
